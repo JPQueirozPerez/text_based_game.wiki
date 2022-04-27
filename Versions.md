@@ -1,6 +1,10 @@
 # Version 0.0
+* [Mockup until v1](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1)
+* UML
+* First approach to the project
 
 # Version 0.1
+* Basic version of the project
 
 # Version 0.2
 
