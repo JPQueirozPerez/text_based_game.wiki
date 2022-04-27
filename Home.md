@@ -1,3 +1,3 @@
 Welcome to the text_based_game wiki!
 
-Mockup v1
+[## Mockup v1](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1)
