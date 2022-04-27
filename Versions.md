@@ -4,7 +4,7 @@
 * First approach to the project
 
 # Version 0.1
-* Basic version of the project
+* Basic fighting system
 
 # Version 0.2
 
@@ -23,3 +23,4 @@
 # Version 0.9
 
 # Version 1.0
+* Saving system
