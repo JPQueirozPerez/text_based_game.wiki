@@ -62,4 +62,4 @@ When the user access to one of the cardinal points, four situations can occur:
 The user will be able to have a dialogue with an NPC in which they can receive rewards based on their answers or receive quests. Then the user returns to the Game Menu.
 
 # Functionality
-[https://drive.google.com/file/d/1nhB6mz-zeUHM-DS8sfMeoFHEtjpg2wxj/view?usp=sharing](Mockup of the functionality)
+[Mockup of the functionality](https://drive.google.com/file/d/1nhB6mz-zeUHM-DS8sfMeoFHEtjpg2wxj/view?usp=sharing)
