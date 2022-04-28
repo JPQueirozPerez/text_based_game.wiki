@@ -16,9 +16,9 @@ In this menu, the user will choose between different options of the character, a
 
 ## Game Menu
 * North: The choice of a cardinal point can lead to different possible results. [access to Results]
-* East: [see North]
-* South: [see North]
-* West: [see North]
+* East: (_see North_)
+* South: (_see North_)
+* West: (_see North_)
 * Inventory: This options allows access to the Inventory Menu. [access Inventory Menu]
 * Character: This options allows access to the Character Menu. [access Character Menu]
 * Save: This option allows to save the game.
