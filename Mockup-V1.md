@@ -22,7 +22,7 @@ In this menu, the user will choose between different options of the character, a
 * Inventory: This options allows access to the Inventory Menu. [access Inventory Menu]
 * Character: This options allows access to the Character Menu. [access Character Menu]
 * Save: This option allows to save the game.
-* Exit to Main Menu: This option allows to return to the Main Menu.
+* Exit to Main Menu: This option allows to return to the [Main Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#main-menu).
 
 ## Inventory Menu
 * See objects: This option shows a list of the object that the users has with their different attributes. 
@@ -50,7 +50,7 @@ When the user access to one of the cardinal points, four situations can occur:
 
 1. The combat works based on different attributes, the damage is based on the Strength of the attacker and the Defense of the one receiving the attack; Speed determines who attacks first; Dexterity determines whether the attacker is more likely to miss and also whether they can critically strike; Life determines whether the character is still alive or not.
 2. Skills allow you to temporarily improve attributes of the character or the enemy and/or affect the status of the character or the enemy (e.g. heal life or poison the other character).
-3. If the player character runs out of health points, the user loses: a loss text message will come out and they will return to the Main Menu.
+3. If the player character runs out of health points, the user loses: a loss text message will come out and they will return to the [Main Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#main-menu).
 4. If the player character wins, they will receive an item reward, experience points, and return to the [Game Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#game-menu).
 
 ## Shop Menu
