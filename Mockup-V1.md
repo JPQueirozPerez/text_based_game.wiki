@@ -15,7 +15,7 @@
 In this menu, the user will choose between different options of the character, as their name o their class. Then the user is taken to the [Game Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#game-menu).
 
 ## Game Menu
-* North: The choice of a cardinal point can lead to different possible results. [access to Results]
+* North: The choice of a cardinal point can lead to different possible [results](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#results).
 * East: (_see North_)
 * South: (_see North_)
 * West: (_see North_)
