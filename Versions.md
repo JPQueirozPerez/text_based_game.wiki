@@ -4,6 +4,8 @@
 * First approach to the project
 
 # Version 0.1
+* Models
+* Basic game view
 * Basic fighting system
 
 # Version 0.2
