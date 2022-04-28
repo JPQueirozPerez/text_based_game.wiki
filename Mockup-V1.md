@@ -58,7 +58,7 @@ When the user access to one of the cardinal points, four situations can occur:
 * Sell: This option allows selling an object.
 * Exit the shop: [access Game Menu]
 
-## NPC Menu:
+## NPC Menu
 The user will be able to have a dialogue with an NPC in which they can receive rewards based on their answers or receive quests. Then the user returns to the Game Menu.
 
 # Functionality
