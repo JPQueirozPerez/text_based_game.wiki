@@ -10,7 +10,7 @@
 * Basic fighting system
 
 # Version 0.2
-*prueba
+
 
 # Version 0.3
 
