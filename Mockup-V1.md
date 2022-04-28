@@ -38,7 +38,7 @@ In this menu, the user will choose between different options of the character, a
 ## Results
 When the user access to one of the cardinal points, four situations can occur:
 * Fight: [access to Fight Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#fight-menu).
-* Shop: [access to Shop Menu]
+* Shop: [access to Shop Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#shop-menu).
 * NPC: [access to NPC Menu]
 * Description: This option shows a descriptive text and takes the user one more time to the [Game Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#game-menu).
 
