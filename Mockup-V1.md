@@ -2,7 +2,7 @@
 
 ## Main Menu
 
-* New Game: This option allows start a new game [access to Character Creation Menu]
+* New Game: This option allows start a new game [access to Character Creation Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#character-creation-menu)
 * Continue: This option allows continue a game from the last saved game [access to Game Menu]
 * Options: This option allows access to the game options [access to Option Menu]  
 * Exit: This option exits the program.
