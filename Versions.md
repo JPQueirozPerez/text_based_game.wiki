@@ -10,21 +10,39 @@
 * Basic fighting system
 
 # Version 0.2
-
+* Add parameters to the fight system
+* Add item attribute to inventory menu
+* Model inheritance 
 
 # Version 0.3
+* Add item characteristics
+* Add inventory view
+* Add chararacter characteristics
 
 # Version 0.4
+* Add to inventory controller equip objects system
+* Show equipped objects on character view
 
 # Version 0.5
+* Add characterClass to character controller
+* Add characterClass to character view
 
 # Version 0.6
+* Refactor Main Menu view
+* Refactor Game Menu view
 
 # Version 0.7
+* Create results controller
+* Add results to Game Menu view
 
 # Version 0.8
+* Shop controller
+* Shop view
 
 # Version 0.9
+* Create option view
+* Language controller
+* Add skills controller to fight view
 
 # Version 1.0
 * Saving system
