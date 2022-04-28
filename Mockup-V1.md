@@ -20,7 +20,7 @@ In this menu, the user will choose between different options of the character, a
 * South: (_see North_)
 * West: (_see North_)
 * Inventory: This options allows [access to Inventory Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#inventory-menu).
-* Character: This options allows access to the Character Menu. [access Character Menu]
+* Character: This options allows [access to Character Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#character-menu).
 * Save: This option allows to save the game.
 * Exit to Main Menu: This option allows to return to the [Main Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#main-menu).
 
