@@ -5,6 +5,7 @@
 
 # Version 0.1
 * Models
+* FrontController
 * Basic game view
 * Basic fighting system
 
