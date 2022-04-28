@@ -1,6 +1,6 @@
 # Version 0.0
 * [Mockup until v1](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1)
-* [UML draft[(https://github.com/JPQueirozPerez/text_based_game/wiki/UML-Draft)
+* [UML draft](https://github.com/JPQueirozPerez/text_based_game/wiki/UML-Draft)
 * First approach to the project
 
 # Version 0.1
