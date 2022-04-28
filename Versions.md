@@ -20,7 +20,7 @@
 * Add chararacter characteristics
 
 # Version 0.4
-* Add to inventory controller equip objects system
+* Add to inventory controller a equip objects system
 * Show equipped objects on character view
 
 # Version 0.5
