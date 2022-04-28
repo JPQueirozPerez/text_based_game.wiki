@@ -19,7 +19,7 @@ In this menu, the user will choose between different options of the character, a
 * East: (_see North_)
 * South: (_see North_)
 * West: (_see North_)
-* Inventory: This options allows access to the Inventory Menu. [access Inventory Menu]
+* Inventory: This options allows [access to Inventory Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#inventory-menu).
 * Character: This options allows access to the Character Menu. [access Character Menu]
 * Save: This option allows to save the game.
 * Exit to Main Menu: This option allows to return to the [Main Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#main-menu).
@@ -45,7 +45,7 @@ When the user access to one of the cardinal points, four situations can occur:
 ## Fight Menu
 * Attack: This option allows the user to attack.
 * Skills: This option allows the user to use one of the character' skills.
-* Inventory: This option allows to access the Inventory Menu. [access Inventory Menu]
+* Inventory: This option allows [access to Inventory Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#inventory-menu).
 * Escape: This option allows the user to try escaping the combat. If it is achieved go back to [Game Menu](https://github.com/JPQueirozPerez/text_based_game/wiki/Mockup-V1#game-menu) 
 
 1. The combat works based on different attributes, the damage is based on the Strength of the attacker and the Defense of the one receiving the attack; Speed determines who attacks first; Dexterity determines whether the attacker is more likely to miss and also whether they can critically strike; Life determines whether the character is still alive or not.
