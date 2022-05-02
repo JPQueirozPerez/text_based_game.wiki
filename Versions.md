@@ -5,6 +5,7 @@
 
 # Version 0.1
 * Models
+* Model inheritance
 * FrontController
 * Basic game view
 * Basic fighting system
@@ -12,7 +13,7 @@
 # Version 0.2
 * Add parameters to the fight system
 * Add item attribute to inventory menu
-* Model inheritance 
+* Player creation
 
 # Version 0.3
 * Add item characteristics
