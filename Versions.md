@@ -9,6 +9,7 @@
 * FrontController
 * Basic game view
 * Basic fighting system
+* Basic inventory system
 
 # Version 0.2
 * Add parameters to the fight system
