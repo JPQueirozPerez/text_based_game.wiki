@@ -3,7 +3,7 @@
 * [UML draft](https://github.com/JPQueirozPerez/text_based_game/wiki/UML-Draft)
 * First approach to the project
 
-# Version 0.1
+# [Version 0.1](https://github.com/JPQueirozPerez/text_based_game/commit/cfec0ec1f9dcd87b911f606ddd35248d737dc2be)
 * Models
 * Model inheritance
 * FrontController
