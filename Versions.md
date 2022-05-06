@@ -14,11 +14,11 @@
 # Version 0.2
 * Add parameters to the fight system
 * Add item attribute to inventory menu
+* Add inventory view
 * Player creation
 
 # Version 0.3
 * Add item characteristics
-* Add inventory view
 * Add chararacter characteristics
 
 # Version 0.4
