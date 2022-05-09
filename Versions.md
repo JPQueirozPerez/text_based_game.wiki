@@ -15,31 +15,34 @@
 * Add parameters to the fight system
 * Add item attribute to inventory menu
 * Add inventory view
+* Add item characteristics
+* Add character characteristics
+* Add to inventory controller a equip objects system
+* Add characterClass to character controller
+* Add characterClass to character view
 * Player creation
 
 # Version 0.3
-* Add item characteristics
-* Add chararacter characteristics
-
-# Version 0.4
-* Add to inventory controller a equip objects system
 * Show equipped objects on character view
-
-# Version 0.5
-* Add characterClass to character controller
-* Add characterClass to character view
-
-# Version 0.6
 * Refactor Main Menu view
 * Refactor Game Menu view
 
-# Version 0.7
+# Version 0.4
 * Create results controller
 * Add results to Game Menu view
 
-# Version 0.8
+# Version 0.5
 * Shop controller
 * Shop view
+
+# Version 0.6
+
+
+# Version 0.7
+
+
+# Version 0.8
+
 
 # Version 0.9
 * Create option view
