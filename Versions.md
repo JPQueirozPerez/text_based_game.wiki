@@ -11,7 +11,7 @@
 * Basic fighting system
 * Basic inventory system
 
-# Version 0.2
+# [Version 0.2](https://github.com/JPQueirozPerez/text_based_game/commit/e6e8db627f9f2590dabe830f7ac4637d2d8cc98b)
 * Add parameters to the fight system
 * Add item attribute to inventory menu
 * Add inventory view
