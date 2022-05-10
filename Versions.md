@@ -17,12 +17,12 @@
 * Add inventory view
 * Add item characteristics
 * Add character characteristics
-* Add to inventory controller a equip objects system
 * Add characterClass to character controller
 * Add characterClass to character view
 * Player creation
 
 # Version 0.3
+* Add to inventory controller a equip objects system
 * Show equipped objects on character view
 * Refactor Main Menu view
 * Refactor Game Menu view
