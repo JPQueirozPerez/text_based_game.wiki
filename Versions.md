@@ -28,12 +28,12 @@
 * Refactor Game Menu view
 
 # Version 0.4
-* Create results controller
-* Add results to Game Menu view
-
-# Version 0.5
 * Shop controller
 * Shop view
+
+# Version 0.5
+* Create results controller
+* Add results to Game Menu view
 
 # Version 0.6
 
