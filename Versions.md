@@ -19,6 +19,7 @@
 * Add character characteristics
 * Add characterClass to character controller
 * Add characterClass to character view
+* Add visuals
 * Player creation
 
 # Version 0.3
