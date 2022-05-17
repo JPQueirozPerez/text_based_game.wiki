@@ -31,6 +31,8 @@
 # Version 0.4
 * Shop controller
 * Shop view
+* Craft controller
+* Craft view
 
 # Version 0.5
 * Create results controller
