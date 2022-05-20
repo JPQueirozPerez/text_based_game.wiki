@@ -28,7 +28,7 @@
 * Refactor Main Menu view
 * Refactor Game Menu view
 
-# Version 0.4
+# [Version 0.4](https://github.com/JPQueirozPerez/text_based_game/commit/c290b1674ed49fac652fd2e52dfc0e362973aaaf)
 * Shop controller
 * Shop view
 * Craft controller
