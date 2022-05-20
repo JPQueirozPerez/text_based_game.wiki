@@ -22,7 +22,7 @@
 * Add visuals
 * Player creation
 
-# Version 0.3
+# [Version 0.3](https://github.com/JPQueirozPerez/text_based_game/commit/f4192fec17bbbc628acea4b2161239a2554cf8fa)
 * Add to inventory controller a equip objects system
 * Show equipped objects on character view
 * Refactor Main Menu view
