@@ -35,11 +35,11 @@
 * Craft view
 
 # Version 0.5
-* Create results controller
-* Add results to Game Menu view
+
 
 # Version 0.6
-
+* Create results controller
+* Add results to Game Menu view
 
 # Version 0.7
 
