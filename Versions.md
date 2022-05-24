@@ -35,7 +35,8 @@
 * Craft view
 
 # Version 0.5
-
+* Application refactor
+* Basic DB
 
 # Version 0.6
 * Create results controller
