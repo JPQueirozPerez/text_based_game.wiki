@@ -34,24 +34,15 @@
 * Craft controller
 * Craft view
 
-# Version 0.5
-* Application refactor
-* Basic DB
+# [Version 0.5](https://github.com/JPQueirozPerez/text_based_game/commit/d6160c32760a410c5055653bb65aa014dd542df0)
+* Final application refactor
 
 # Version 0.6
-* Create results controller
-* Add results to Game Menu view
 
 # Version 0.7
 
-
 # Version 0.8
 
-
 # Version 0.9
-* Create option view
-* Language controller
-* Add skills controller to fight view
 
 # Version 1.0
-* Saving system
